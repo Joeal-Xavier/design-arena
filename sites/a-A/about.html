@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the research — NZ Veterans’ History (design preview)</title>
+<meta name="description" content="How this project researches and writes veterans’ stories: method, sources, and how to contribute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Literata:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-war="ww2">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#1d4a75"/><path d="M18 7l3 8h8l-6.5 5 2.5 8-7-5-7 5 2.5-8L7 15h8z" fill="#fff"/></svg>
+      <span>NZ Veterans’ History<small>Research and remembered stories</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" style="padding-top:2.5rem">
+  <div class="prose">
+    <p class="eyebrow">About the research</p>
+    <h1>How we find, check and tell these stories</h1>
+    <p class="lede">This page describes the method the finished project would follow. In this design preview, every story is a sample with a fictional person.</p>
+
+    <div class="callout"><strong>Sample content.</strong> No story here records a real veteran. Names are invented, and quotes are written for the preview.</div>
+
+    <h2>Method</h2>
+    <ol>
+      <li><strong>Start with a question.</strong> What was daily life like for a signaller, a nurse, a farm worker on the home front?</li>
+      <li><strong>Gather sources.</strong> Letters, diaries, service files, newspapers, photographs and oral histories.</li>
+      <li><strong>Cross-check.</strong> Dates, places and units are compared across at least two independent sources.</li>
+      <li><strong>Write with care.</strong> Stories are plain, respectful and honest about difficult subjects, including disagreement over wars.</li>
+      <li><strong>Review.</strong> Families and, where possible, community representatives are invited to read and correct before publication.</li>
+    </ol>
+
+    <h2>Sources we would use</h2>
+    <ul>
+      <li>Archives, libraries and museum collections, including service records and digitised newspapers.</li>
+      <li>Official histories and academic work, read critically.</li>
+      <li>Family papers shared with permission.</li>
+      <li>Oral history interviews, recorded with informed consent.</li>
+    </ul>
+
+    <h2>Fair and respectful storytelling</h2>
+    <p>We avoid sensational detail. Wars are remembered differently by different people, and that includes civilians, allies and former opponents. Where a conflict is still debated, we say so. Māori and Pasifika service, women’s service and the home front belong in this history too.</p>
+
+    <h2 id="contribute">How to contribute</h2>
+    <p>In a finished project, families could offer a story or a document by contacting the editors. Contributors would be asked for permission from the people involved, a short outline, and any images they are happy to share. Nothing would be published without agreement.</p>
+    <p>For developers of this preview: every story lives in one file, <code>data/stories.js</code>. To add a story, add one object to the list with an <code>id</code>, <code>war</code>, <code>title</code>, <code>summary</code>, <code>art</code> and a <code>body</code> array. Pages update automatically.</p>
+    <p><a class="btn" href="browse.html">Browse the sample stories</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Design preview — sample content.</strong> All stories on this site are samples featuring fictional people. Historical context is general. Nothing here is an official record.</p>
+    <p><a href="index.html">Home</a> · <a href="browse.html">Browse</a> · <a href="about.html">About the research</a></p>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>

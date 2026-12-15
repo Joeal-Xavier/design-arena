@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aravam Physio Care, Coimbatore (sample site)</title>
+<meta name="description" content="Sample website for a fictional physiotherapy clinic in Coimbatore. Book a visit by WhatsApp.">
+<meta name="theme-color" content="#f7f4ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=Noto+Sans+Tamil:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["MedicalBusiness", "Physiotherapy"],
+  "name": "Aravam Physio Care (sample, fictional clinic)",
+  "description": "Sample listing for a fictional physiotherapy clinic in Coimbatore. Not a real business.",
+  "telephone": "+91 90000 00000",
+  "medicalSpecialty": "PhysicalTherapy",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "24 Example Street, Sample Nagar",
+    "addressLocality": "Coimbatore",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "641000",
+    "addressCountry": "IN"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "13:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "13:00" }
+  ],
+  "availableLanguage": ["English", "Tamil"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<div class="sample"><p class="container" data-i18n="badge">Sample site: a fictional clinic with placeholder details.</p></div>
+
+<header class="top">
+  <div class="container top__row">
+    <a class="brand" href="#top" aria-label="Aravam Physio Care">
+      <svg class="brand__mark" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 3v18M8 6h8M7.5 11h9M8 16h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="brand__name">Aravam Physio Care</span>
+    </a>
+    <nav class="top__nav" aria-label="Sections" data-i18n-attr="aria-label:navLabel">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#therapist" data-i18n="navTherapist">Therapist</a>
+      <a href="#timings" data-i18n="navTimings">Timings</a>
+      <a href="#reviews" data-i18n="navReviews">Reviews</a>
+      <a href="#enquiry" data-i18n="navEnquiry">Enquiry</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:langLabel">
+      <button type="button" class="lang__btn" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" class="lang__btn" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <h1 id="hero-title">Aravam Physio Care</h1>
+      <p class="lead" data-i18n="heroLead">Gentle, unhurried physiotherapy for the whole family in Coimbatore.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" id="hero-wa" data-wa data-fab-hide href="https://wa.me/919000000000?text=Hello%20Aravam%20Physio%20Care%2C%20I%20would%20like%20to%20book%20a%20visit.">
+          <svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.6 20.4l4.2-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.8c.3 2.6 2.6 5 5.6 5.9l1.2-1.4-2-1-.8.8c-1-.4-2-1.3-2.4-2.4l.8-.8-1-2z" fill="currentColor"/></svg>
+          <span data-i18n="bookWa">Book via WhatsApp</span>
+        </a>
+        <a class="btn btn--clear" href="tel:+919000000000"><span data-i18n="callUs">Call</span> <span class="num nowrap">+91 90000 00000</span></a>
+      </div>
+      <p class="hero__note" data-i18n="heroNote">Sample clinic. All names and details on this page are placeholders.</p>
+    </div>
+    <figure class="preview plastic" style="--t: var(--p-thu)">
+      <figcaption data-i18n="previewCap">The message the button opens</figcaption>
+      <p class="preview__bubble" data-i18n="previewMsg">Hello Aravam Physio Care, I would like to book a visit.</p>
+      <p class="preview__foot" data-i18n="previewFoot">You can edit it in WhatsApp before sending.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <h2 id="services-title" data-i18n="servicesTitle">What we help with</h2>
+    <ul class="services">
+      <li class="plastic" style="--t: var(--p-mon)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="4" rx="1.5"/><rect x="7" y="9" width="10" height="4" rx="1.5"/><rect x="8" y="15" width="8" height="4" rx="1.5"/><path d="M12 19v2"/></g></svg>
+        <div><h3 data-i18n="s1t">Back and neck pain</h3><p data-i18n="s1d">Posture checks, gentle movement and simple exercises for stiff or aching backs and necks.</p></div>
+      </li>
+      <li class="plastic" style="--t: var(--p-tue)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7"/><path d="M10 3h4M12 3v3.5M12 13.5l3-2.5"/></g></svg>
+        <div><h3 data-i18n="s2t">Sports injury</h3><p data-i18n="s2d">Rehab plans for sprains and strains, and a sensible way back to your game.</p></div>
+      </li>
+      <li class="plastic" style="--t: var(--p-wed)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M10.5 10.5l3 3M9.3 13.7h.01M14.7 10.3h.01"/></g></svg>
+        <div><h3 data-i18n="s3t">Post-surgery rehab</h3><p data-i18n="s3d">Step by step movement after an operation, following your surgeon’s advice.</p></div>
+      </li>
+      <li class="plastic" style="--t: var(--p-fri)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><rect x="8" y="4" width="8" height="8" rx="1.5"/></g></svg>
+        <div><h3 data-i18n="s4t">Paediatric</h3><p data-i18n="s4d">Play-based sessions for children, with a parent beside them throughout.</p></div>
+      </li>
+      <li class="plastic" style="--t: var(--p-sat)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21V8a4 4 0 1 1 8 0"/><path d="M5 21h8"/></g></svg>
+        <div><h3 data-i18n="s5t">Elderly mobility</h3><p data-i18n="s5d">Balance, strength and walking practice for steadier days at home.</p></div>
+      </li>
+      <li class="plastic" style="--t: var(--p-sun)">
+        <svg class="icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-5-2.5-7-6.5-7-10.5C5 6 8 4 12 3c4 1 7 3 7 7.5 0 4-2 8-7 10.5z"/><path d="M12 8v13"/></g></svg>
+        <div><h3 data-i18n="s6t">Women’s health</h3><p data-i18n="s6d">Support during pregnancy, after birth and for pelvic health, in a private room.</p></div>
+      </li>
+    </ul>
+    <p class="fine" data-i18n="servicesNote">Every plan starts with an assessment. We do not promise outcomes.</p>
+  </div>
+</section>
+
+<section class="section band--ink" id="therapist" aria-labelledby="therapist-title">
+  <div class="container therapist">
+    <div>
+      <h2 id="therapist-title" data-i18n="therapistTitle">Meet your therapist</h2>
+      <p class="therapist__name" data-i18n="therapistName">Dr. Tara Venkat (sample name)</p>
+      <p class="therapist__quals" data-i18n="therapistQuals">Physiotherapist with bachelor’s and master’s level training. Qualification details here are placeholders.</p>
+    </div>
+    <ol class="approach">
+      <li><h3 data-i18n="a1t">Listen first</h3><p data-i18n="a1d">We start with your story and the daily tasks that feel hard.</p></li>
+      <li><h3 data-i18n="a2t">Explain clearly</h3><p data-i18n="a2d">In Tamil or English, with family welcome in the room.</p></li>
+      <li><h3 data-i18n="a3t">Practise together</h3><p data-i18n="a3d">A few simple exercises you can repeat at home.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="timings" aria-labelledby="timings-title">
+  <div class="container timings">
+    <div>
+      <h2 id="timings-title" data-i18n="timingsTitle">Timings</h2>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <table class="hours">
+        <caption data-i18n="hoursCap">Clinic hours (sample)</caption>
+        <thead><tr><th scope="col" data-i18n="thDay">Day</th><th scope="col" data-i18n="thTime">Hours</th></tr></thead>
+        <tbody>
+          <tr data-days="1,2,3,4,5" data-ranges="07:00-13:00,16:00-20:00"><th scope="row" data-i18n="dMonFri">Monday to Friday</th><td class="num" data-i18n="tMonFri">7:00 am to 1:00 pm, 4:00 pm to 8:00 pm</td></tr>
+          <tr data-days="6" data-ranges="07:00-13:00"><th scope="row" data-i18n="dSat">Saturday</th><td class="num" data-i18n="tSat">7:00 am to 1:00 pm</td></tr>
+          <tr data-days="0" data-ranges=""><th scope="row" data-i18n="dSun">Sunday</th><td data-i18n="tSun">Closed</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="where">
+      <h3 data-i18n="addrTitle">Find us</h3>
+      <address data-i18n="addr">Aravam Physio Care, 24 Example Street, Sample Nagar, Coimbatore, Tamil Nadu 641000 (sample address)</address>
+      <figure class="map">
+        <svg viewBox="0 0 320 200" role="img" aria-label="Map placeholder, not a real map" data-i18n-attr="aria-label:mapLabel" focusable="false">
+          <rect class="map__land" width="320" height="200"/>
+          <path class="map__park" d="M200 20h90v60h-90z"/>
+          <path class="map__road map__road--main" d="M0 120L130 100 320 140M110 0l40 200"/>
+          <path class="map__road" d="M0 40h200M220 90v110M30 160h130M240 0v70"/>
+          <g class="map__pin"><path d="M150 112c-9-12-13-18-13-25a13 13 0 0 1 26 0c0 7-4 13-13 25z"/><circle cx="150" cy="87" r="5"/></g>
+        </svg>
+        <figcaption data-i18n="mapCap">Map placeholder, not a real map</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews" aria-labelledby="reviews-title">
+  <div class="container">
+    <h2 id="reviews-title" data-i18n="reviewsTitle">What patients say</h2>
+    <div class="reviews">
+      <figure class="review plastic" style="--t: var(--p-thu)">
+        <blockquote><p data-i18n="r1">The exercises were explained in simple Tamil, and my mother never felt rushed.</p></blockquote>
+        <figcaption><span class="tag" data-i18n="sampleReview">Sample review</span> <span data-i18n="r1n">Reviewer A (fictional)</span></figcaption>
+      </figure>
+      <figure class="review plastic" style="--t: var(--p-wed)">
+        <blockquote><p data-i18n="r2">Booking on WhatsApp was easy. I chose a time that suited my work.</p></blockquote>
+        <figcaption><span class="tag" data-i18n="sampleReview">Sample review</span> <span data-i18n="r2n">Reviewer B (fictional)</span></figcaption>
+      </figure>
+      <figure class="review plastic" style="--t: var(--p-fri)">
+        <blockquote><p data-i18n="r3">A clean room, patient listening and a plan I could follow at home.</p></blockquote>
+        <figcaption><span class="tag" data-i18n="sampleReview">Sample review</span> <span data-i18n="r3n">Reviewer C (fictional)</span></figcaption>
+      </figure>
+      <figure class="review plastic" style="--t: var(--p-tue)">
+        <blockquote><p data-i18n="r4">They let me bring my son along, so we both understood the exercises.</p></blockquote>
+        <figcaption><span class="tag" data-i18n="sampleReview">Sample review</span> <span data-i18n="r4n">Reviewer D (fictional)</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--form" id="enquiry" aria-labelledby="enquiry-title">
+  <div class="container enquiry">
+    <div class="enquiry__intro">
+      <h2 id="enquiry-title" data-i18n="enquiryTitle">Send an enquiry</h2>
+      <p class="lead" data-i18n="enquiryLead">This opens WhatsApp with your message ready. Nothing is sent until you press send there.</p>
+    </div>
+    <form class="tray" id="enquiry-form" novalidate>
+      <div class="form-error" id="form-error" role="alert" tabindex="-1" hidden></div>
+      <div class="field">
+        <label for="f-name" data-i18n="lName">Your name</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+        <p class="field__err" id="e-name" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-phone" data-i18n="lPhone">Phone number</label>
+        <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="h-phone e-phone">
+        <p class="field__hint" id="h-phone" data-i18n="hPhone">10 digits, for example 90000 00000</p>
+        <p class="field__err" id="e-phone" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-concern" data-i18n="lConcern">What is troubling you?</label>
+        <textarea id="f-concern" name="concern" rows="3" required aria-describedby="e-concern"></textarea>
+        <p class="field__err" id="e-concern" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-time" data-i18n="lTime">Preferred time</label>
+        <select id="f-time" name="time" required aria-describedby="e-time">
+          <option value="" data-i18n="oChoose">Choose a time</option>
+          <option value="Morning" data-i18n="oMorning">Morning</option>
+          <option value="Afternoon" data-i18n="oAfternoon">Afternoon</option>
+          <option value="Evening" data-i18n="oEvening">Evening</option>
+          <option value="Any time" data-i18n="oAny">Any time</option>
+        </select>
+        <p class="field__err" id="e-time" hidden></p>
+      </div>
+      <div class="form-actions" data-fab-hide>
+        <button class="btn btn--primary" type="submit"><span data-i18n="submitWa">Open WhatsApp</span></button>
+        <p class="fine" id="fallback" hidden><span data-i18n="fallbackText">Nothing opened?</span> <a id="fallback-link" href="#" target="_blank" rel="noopener" data-i18n="fallbackLink">Open WhatsApp here</a></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <div>
+      <p class="foot__name">Aravam Physio Care</p>
+      <p class="foot__sample" data-i18n="footSample">A sample website for a fictional clinic. Nothing here is a real service, person or registration.</p>
+    </div>
+    <div>
+      <p data-i18n="footNote">Physiotherapy suits people differently. This page is general information, not medical advice.</p>
+      <p><a class="foot__tel num" href="tel:+919000000000">+91 90000 00000</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/919000000000?text=Hello%20Aravam%20Physio%20Care%2C%20I%20would%20like%20to%20book%20a%20visit." data-wa target="_blank" rel="noopener" aria-label="Book via WhatsApp" data-i18n-attr="aria-label:bookWa">
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.6 20.4l4.2-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.8c.3 2.6 2.6 5 5.6 5.9l1.2-1.4-2-1-.8.8c-1-.4-2-1.3-2.4-2.4l.8-.8-1-2z" fill="currentColor"/></svg>
+</a>
+
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

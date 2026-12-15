@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aotearoa Service Stories — New Zealand veterans' history (design preview)</title>
+<meta name="description" content="Read sample stories and research notes about New Zealand veterans, from the South African War to modern peacekeeping. A design preview with invented, clearly labelled sample content.">
+<meta name="theme-color" content="#f7f2e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Cpath d='M9 6h5l9 20h-5z' fill='%23f7f2e8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top">
+  <div class="banner" role="note"><span>Design preview — sample content</span></div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1c1a17"/><path d="M9 6h5l9 20h-5z" fill="#f7f2e8"/></svg>Aotearoa Service Stories</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="browse.html">Browse stories</a>
+        <a href="about.html">About the research</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div data-enter>
+        <p class="eyebrow">New Zealand veterans' history</p>
+        <h1>Seven conflicts. <em>Ordinary people</em> in every one.</h1>
+        <p class="lede">Read stories of New Zealanders who served, from the South African War to peacekeeping missions today. Each one is told at a human scale: the letters, the work, the weather, the journey home.</p>
+        <div class="btn-row">
+          <a class="btn" href="browse.html">Browse the stories</a>
+          <a class="btn ghost" href="about.html">How we research</a>
+        </div>
+        <div class="fact-row">
+          <div><b id="statStories">9</b><span>sample stories</span></div>
+          <div><b id="statWars">7</b><span>conflicts and missions</span></div>
+          <div><b>120+</b><span>years of service covered</span></div>
+        </div>
+      </div>
+      <svg class="ribbons" viewBox="0 0 320 380" role="img" aria-label="Decorative drawing of a medal hanging from a ribbon striped in the seven colours used on this site, one for each conflict.">
+        <path d="M60 0h200v190H60z" fill="#efe8d9"/>
+        <g>
+          <rect x="82" y="0" width="22" height="190" fill="#7a4f00"/>
+          <rect x="104" y="0" width="22" height="190" fill="#9b1f2a"/>
+          <rect x="126" y="0" width="22" height="190" fill="#1d3f6e"/>
+          <rect x="148" y="0" width="22" height="190" fill="#0b5d5d"/>
+          <rect x="170" y="0" width="22" height="190" fill="#2d6224"/>
+          <rect x="192" y="0" width="22" height="190" fill="#96255f"/>
+          <rect x="214" y="0" width="22" height="190" fill="#005f86"/>
+        </g>
+        <path d="M82 190h154l-14 22H96z" fill="#1c1a17" opacity=".2"/>
+        <circle cx="159" cy="268" r="82" fill="#fffdf8" stroke="#1c1a17" stroke-width="5"/>
+        <circle cx="159" cy="268" r="66" fill="none" stroke="#1c1a17" stroke-width="2" stroke-dasharray="3 6"/>
+        <path d="M159 218l12 26 28 3-21 19 6 28-25-14-25 14 6-28-21-19 28-3z" fill="#1c1a17"/>
+        <path d="M130 322h58" stroke="#1c1a17" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="wars-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="wars-h">Start with a conflict</h2>
+        <p>Each conflict has its own colour, and it follows you through the cards, the story pages and the filters.</p>
+      </div>
+      <div class="war-grid" id="warGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="feat-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="feat-h">Recent sample stories</h2>
+        <p>Every story here is a sample with an invented person. They show how the finished site will read.</p>
+      </div>
+      <ul class="cards" id="featured"></ul>
+      <div class="btn-row"><a class="btn" href="browse.html">See all stories</a></div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="how-h">
+    <div class="wrap narrow">
+      <h2 id="how-h">How to use this site</h2>
+      <ol class="steps">
+        <li><strong>Browse or search.</strong> Filter by conflict, or type a word such as “letters”, “nurse” or “jungle”.</li>
+        <li><strong>Read at your pace.</strong> Each story shows a reading time, so you can pick one for a lesson or a lunch break.</li>
+        <li><strong>Look for your own family.</strong> The research page explains where service records are kept and how to share what you find.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Aotearoa Service Stories</strong> is a design preview. All people, letters and quotations in the sample stories are invented.</p>
+      <p>Historical context is general. It is not a record of any real person or unit.</p>
+    </div>
+    <p><a href="browse.html">Browse</a> · <a href="about.html">About the research</a></p>
+  </div>
+</footer>
+
+<script src="data/stories.js"></script>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  "use strict";
+  var D = window.NZV, N = window.NZ;
+  document.getElementById("statStories").textContent = D.stories.length;
+  document.getElementById("statWars").textContent = D.wars.length;
+  var counts = {};
+  D.stories.forEach(function (s) { counts[s.war] = (counts[s.war] || 0) + 1; });
+  document.getElementById("warGrid").innerHTML = D.wars.map(function (w) {
+    var n = counts[w.id] || 0;
+    return '<a class="war-tile" data-war="' + w.id + '" href="browse.html?war=' + w.id + '"><strong>' + N.esc(w.name) +
+      "</strong><span>" + w.years + " · " + n + (n === 1 ? " story" : " stories") + "</span></a>";
+  }).join("");
+  var picks = [D.stories[0], D.stories[3], D.stories[5]];
+  document.getElementById("featured").innerHTML = picks.map(function (s) { return N.card(s); }).join("");
+})();
+</script>
+</body>
+</html>

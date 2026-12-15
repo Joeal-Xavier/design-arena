@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse stories — Aotearoa Service Stories (design preview)</title>
+<meta name="description" content="Search and filter sample stories of New Zealand veterans by keyword and by conflict, from the South African War to peacekeeping.">
+<meta name="theme-color" content="#f7f2e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1a17'/%3E%3Cpath d='M9 6h5l9 20h-5z' fill='%23f7f2e8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top">
+  <div class="banner" role="note"><span>Design preview — sample content</span></div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1c1a17"/><path d="M9 6h5l9 20h-5z" fill="#f7f2e8"/></svg>Aotearoa Service Stories</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="browse.html" aria-current="page">Browse stories</a>
+        <a href="about.html">About the research</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <p class="eyebrow">Browse</p>
+      <h1>Find a story</h1>
+      <p class="lede">Search by keyword, or narrow the list to one conflict. All stories are samples.</p>
+    </div>
+
+    <form class="tools" role="search" aria-label="Search and filter stories" onsubmit="return false">
+      <label class="lbl" for="q">Search stories</label>
+      <input class="search" id="q" type="search" placeholder="Try “letters”, “nurse” or “jungle”" autocomplete="off">
+      <fieldset class="filters">
+        <legend>Filter by conflict</legend>
+        <div class="chips" id="chips"></div>
+      </fieldset>
+    </form>
+
+    <p class="count" id="count" role="status" aria-live="polite" aria-atomic="true"></p>
+    <ul class="cards" id="results"></ul>
+    <div class="empty" id="empty" hidden>
+      <h2>No stories match</h2>
+      <p>Try a shorter search word, or choose “All conflicts”.</p>
+      <button class="btn" type="button" id="reset">Clear search and filters</button>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Aotearoa Service Stories</strong> is a design preview. All people, letters and quotations in the sample stories are invented.</p>
+      <p>Historical context is general. It is not a record of any real person or unit.</p>
+    </div>
+    <p><a href="browse.html">Browse</a> · <a href="about.html">About the research</a></p>
+  </div>
+</footer>
+
+<script src="data/stories.js"></script>
+<script src="js/common.js"></script>
+<script src="js/browse.js"></script>
+</body>
+</html>

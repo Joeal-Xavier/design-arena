@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kōrero Tuku Iho — New Zealand veterans' stories</title>
+<meta name="description" content="A design preview of a New Zealand veterans' history site: sample stories from the South African War to modern peacekeeping, with notes on the research behind them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,50;1,9..144,400..600,50&family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 7v18M7 16h18" stroke="currentColor" stroke-width="2" opacity=".0"/><path d="M9 22c3-1 5-5 7-12 2 7 4 11 7 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Kōrero Tuku Iho<small>Stories handed down</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <h1 id="h1">Real lives behind the <em>dates</em> on the memorial.</h1>
+        <p class="lede">Read stories of New Zealanders who served, from the South African War to peacekeeping today, and see how historians piece them together.</p>
+        <div class="actions">
+          <a class="btn" href="browse.html">Browse the stories</a>
+          <a class="btn ghost" href="about.html">How the research works</a>
+        </div>
+      </div>
+      <div class="hero-art" id="hero-art" role="group" aria-label="Four drawn image placeholders in different colour palettes"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="wars-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="wars-h">Seven conflicts, seven colours</h2>
+        <p>Each conflict has its own colour, which follows you through its stories and filters. Choose one to see what is here.</p>
+      </div>
+      <ul class="war-list" id="war-list"></ul>
+      <noscript><p>Please enable JavaScript to see the list of conflicts, or go straight to <a href="browse.html">the story index</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="feat-h" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="feat-h">Start reading</h2>
+        <p>Every story in this preview is a sample with an invented name. Each takes about three minutes.</p>
+      </div>
+      <ul class="cards" id="featured"></ul>
+    </div>
+  </section>
+
+  <section class="band section" aria-labelledby="how-h">
+    <div class="wrap">
+      <div>
+        <h2 id="how-h">Why a design preview?</h2>
+        <p>This site shows how veterans’ stories could be presented: readable, searchable, respectful. The stories are placeholders, written to test the design, not to record real people.</p>
+        <a class="btn" href="about.html">Read about the method</a>
+      </div>
+      <ol>
+        <li><strong>Search</strong> by name, place or word, then narrow by conflict.</li>
+        <li><strong>Read</strong> at a comfortable pace, with a time estimate up front.</li>
+        <li><strong>Contribute</strong> by sharing letters, photos and memories (planned).</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong>Kōrero Tuku Iho</strong>
+      <p>A design preview. All stories are samples with fictional names and general historical context. No images are photographs: every picture is a drawn placeholder.</p>
+      <p>We remember those who served, and those who waited.</p>
+    </div>
+    <nav aria-label="Footer"><ul>
+      <li><a href="browse.html">Browse stories</a></li>
+      <li><a href="about.html">About the research</a></li>
+      <li><a href="about.html#contribute">How to contribute</a></li>
+    </ul></nav>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/art.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

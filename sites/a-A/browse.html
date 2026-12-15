@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse stories — NZ Veterans’ History (design preview)</title>
+<meta name="description" content="Search and filter sample stories about New Zealand veterans by keyword and by war or conflict.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Literata:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#1d4a75"/><path d="M18 7l3 8h8l-6.5 5 2.5 8-7-5-7 5 2.5-8L7 15h8z" fill="#fff"/></svg>
+      <span>NZ Veterans’ History<small>Research and remembered stories</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" style="padding-top:2.5rem">
+  <h1>Browse stories</h1>
+  <p class="lede" style="margin-bottom:1.5rem">Search by keyword, or choose a conflict. Results update as you type.</p>
+
+  <form class="search-panel" id="search-form" role="search" aria-label="Search stories">
+    <label class="big" for="q">Search by keyword</label>
+    <input type="search" id="q" name="q" placeholder="e.g. letters, horses, jungle, nurse" autocomplete="off" aria-controls="results">
+    <fieldset>
+      <legend>Filter by war or conflict</legend>
+      <div class="filters" id="filters"></div>
+    </fieldset>
+  </form>
+
+  <div class="results-bar">
+    <p id="result-count" role="status" aria-live="polite" aria-atomic="true"></p>
+    <button type="button" class="linklike" id="clear" hidden>Clear search and filters</button>
+  </div>
+
+  <ul class="grid" id="results"></ul>
+  <div class="empty" id="empty" hidden>
+    <h2>No stories match</h2>
+    <p>Try a different word, or <button type="button" class="linklike" id="empty-reset">show all stories</button>.</p>
+  </div>
+  <noscript><p class="callout">Search and filters need JavaScript. Stories are listed in <code>data/stories.js</code>.</p></noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Design preview — sample content.</strong> All stories on this site are samples featuring fictional people. Historical context is general. Nothing here is an official record.</p>
+    <p><a href="index.html">Home</a> · <a href="browse.html">Browse</a> · <a href="about.html">About the research</a></p>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/common.js"></script>
+<script src="js/browse.js"></script>
+</body>
+</html>

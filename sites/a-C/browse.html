@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse stories | Ribbon &amp; Record</title>
+<meta name="description" content="Search and filter sample New Zealand veterans’ stories by keyword and by war or conflict.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="browse">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Ribbon &amp; Record</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html" aria-current="page">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>Browse stories</h1>
+      <p>Search the full text of every story, then narrow the list to one conflict.</p>
+    </div>
+
+    <form class="controls" id="search-form" role="search" aria-label="Search stories">
+      <label class="q" for="q">Search by keyword</label>
+      <input type="search" id="q" name="q" autocomplete="off" placeholder="For example: nurse, jungle, winter">
+      <fieldset class="filters">
+        <legend>Filter by war or conflict</legend>
+        <div class="chips" id="chips"></div>
+      </fieldset>
+    </form>
+
+    <p class="status" id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <ul class="cards" id="results"></ul>
+    <div class="empty" id="empty" hidden>
+      <p><strong>No stories match.</strong> Try a shorter keyword, or choose All wars.</p>
+      <p><button type="button" class="btn-link" id="clear">Clear search and filters</button></p>
+    </div>
+    <noscript><p class="empty">Search and filters need JavaScript. Stories are listed from the data file when it is enabled.</p></noscript>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Ribbon &amp; Record</strong> is a design preview with sample content.</p>
+      <p>Made with respect for those who served, and for the families who waited.</p>
+    </div>
+    <div>
+      <p><a href="index.html">Home</a></p>
+      <p><a href="about.html">About the research</a></p>
+    </div>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

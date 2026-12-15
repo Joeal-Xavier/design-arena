@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NZ Veterans’ History — stories and research (design preview)</title>
+<meta name="description" content="A design preview of a website sharing New Zealand veterans’ history research and personal stories. All stories are samples with fictional names.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Literata:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#1d4a75"/><path d="M18 7l3 8h8l-6.5 5 2.5 8-7-5-7 5 2.5-8L7 15h8z" fill="#fff"/></svg>
+      <span>NZ Veterans’ History<small>Research and remembered stories</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Remembering service, one story at a time</p>
+        <h1 id="hero-title">Ordinary people, extraordinary years</h1>
+        <p class="lede">This project brings together research and personal stories about New Zealanders who served, from the South African War to modern peacekeeping. Read about the work, the waiting, the letters and the long road home.</p>
+        <div class="btn-row">
+          <a class="btn" href="browse.html">Browse all stories</a>
+          <a class="btn ghost" href="about.html">How we research</a>
+        </div>
+      </div>
+      <div data-war="ww1" id="hero-art"></div>
+    </div>
+  </section>
+
+  <section class="block wrap" aria-labelledby="feat-title">
+    <h2 id="feat-title">Start with a story</h2>
+    <p class="lede" style="margin-bottom:1.5rem">Each story is a sample written for this preview. The people are fictional; the history around them is real and general.</p>
+    <ul class="grid" id="featured"></ul>
+  </section>
+
+  <section class="block wrap" aria-labelledby="wars-title" style="padding-top:0">
+    <h2 id="wars-title">Explore by conflict</h2>
+    <p class="lede" style="margin-bottom:1.5rem">Every conflict has its own colour, which follows you from the filters to the cards to the story pages.</p>
+    <ul class="grid" id="wars"></ul>
+  </section>
+
+  <section class="block wrap" aria-labelledby="how-title" style="padding-top:0">
+    <div class="callout" data-war="ww2">
+      <h2 id="how-title">Have a story in your family?</h2>
+      <p>Medals in a drawer, letters in a biscuit tin, a name on a memorial: these are all starting points. Read how the research works and how to contribute.</p>
+      <a class="btn" href="about.html#contribute">How to contribute</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Design preview — sample content.</strong> All stories on this site are samples featuring fictional people. Historical context is general. Nothing here is an official record.</p>
+    <p><a href="index.html">Home</a> · <a href="browse.html">Browse</a> · <a href="about.html">About the research</a></p>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/common.js"></script>
+<script>document.getElementById("hero-art").innerHTML = NZH.slot("medal", { note: "a medal and ribbon, drawn for this preview" });</script>
+<script src="js/home.js"></script>
+</body>
+</html>

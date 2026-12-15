@@ -1,0 +1,238 @@
+/* All site content lives in this file. To add a story, add an object to NZV.stories.
+   Body items: plain text = paragraph; "## " = heading; "> " = pull quote.
+   Every story here is a SAMPLE with fictional names. */
+window.NZV = {
+  wars: [
+    { id: "sa", name: "South African War", years: "1899–1902", blurb: "New Zealand's first overseas contingents: mounted riflemen on the veldt." },
+    { id: "ww1", name: "First World War", years: "1914–1918", blurb: "Gallipoli, the Western Front, Sinai and Palestine, and a nation changed." },
+    { id: "ww2", name: "Second World War", years: "1939–1945", blurb: "Fighting overseas, and a whole country mobilised at home." },
+    { id: "korea", name: "Korea", years: "1950–1953", blurb: "Gunners, sailors and infantry in a bitter, mountainous war." },
+    { id: "malaya", name: "Malaya and Borneo", years: "1948–1966", blurb: "Jungle patrols during the Malayan Emergency and Confrontation." },
+    { id: "vietnam", name: "Vietnam", years: "1964–1972", blurb: "A contested war, and a long wait for understanding at home." },
+    { id: "peace", name: "Peacekeeping", years: "1950s–today", blurb: "Service with the United Nations and coalitions, from Sinai to Timor-Leste." }
+  ],
+  stories: [
+    {
+      id: "fenwick-saddle", war: "sa", title: "A Saddle, a Sealed Letter",
+      name: "Trooper Albert Fenwick (fictional)", role: "Mounted rifleman", years: "1900–1902", place: "Transvaal and Orange River Colony",
+      summary: "A Canterbury farm hand learns that the veldt is bigger than any paddock he has ridden.",
+      art: "portrait", art2: "map", tags: ["horses", "letters", "mounted rifles", "farm life"],
+      body: [
+        "Albert Fenwick was twenty-two when he signed up, and he did it mostly because of the horse. He had spent four years breaking in colts for a sheep station inland from Canterbury, and when the call went out for riders who could shoot and look after their mounts, a friend told him the army was paying for exactly what he already did for a living.",
+        "This is a sample story. Albert is an invented person, but the world around him is real. Between 1899 and 1902, New Zealand sent ten contingents of mounted rifles to the South African War, around six and a half thousand men in all. Many were farm workers, shearers and clerks who had grown up in the saddle.",
+        "## The long crossing",
+        "The voyage took about five weeks. Horses were slung aboard in canvas slings and kept in narrow stalls below decks, and the riders spent much of the trip caring for animals that were seasick, frightened and sometimes ill. Albert later wrote that he had never been so tired of the smell of hay.",
+        "> “Nobody told us the country would be so big. You could ride all day and the horizon would not have moved.”",
+        "That line is invented, but it captures a common theme in the soldiers’ letters and diaries that survive in archives: the sheer scale of the high veldt, its dry air, its cold nights and its sudden storms.",
+        "## Work for a mounted rifleman",
+        "Much of the war was not set-piece battle. After the early conventional fighting, the conflict became a long campaign of patrols, columns on the move, scouting and skirmishes against Boer commandos who knew the land well. Mounted troops were prized because they could cover ground quickly. Albert’s days were mostly about distance: saddling before dawn, riding in extended lines, watching ridgelines, and finding water for the horses before finding any for himself.",
+        "Horses were the real casualties of the campaign. Thousands died from disease, heat, poor feed and exhaustion, and the men who rode them often felt each loss keenly. Albert’s own horse, a bay gelding he called Doughboy, carried him for almost a year before going lame. He wrote that parting from the animal was harder than saying goodbye to some of his mates.",
+        "## The sealed letter",
+        "Before he left, Albert’s mother gave him a sealed envelope with instructions not to open it until he was truly homesick. He carried it for nearly eighteen months in a tin with his shaving mirror. When he finally opened it, in a bleak winter camp, he found no advice at all: only a pressed sprig of rosemary from the garden and the words “Come home when you can.”",
+        "Families in New Zealand followed the war through newspapers, which printed casualty lists and letters from the front, and through parcels of socks, tobacco and tinned food sent by community groups. Towns held send-offs for contingents, and the war was talked about in schools and churches across the country.",
+        "## Coming home",
+        "Albert returned in 1902, thinner and quieter, to a country that was already starting to see itself differently. New Zealand’s part in the war helped shape a young nation’s sense that it could stand beside others and send its own people far from home. Historians still debate the war’s causes and its costs, including its heavy toll on civilians in South Africa, and it is worth remembering that these debates are part of honest remembrance.",
+        "Back on the station, Albert went to work with horses again. He never rode a long line across open country without thinking of the veldt, and he kept the little tin, with its dry sprig of rosemary, on a shelf until the end of his life.",
+        "## Questions to think about",
+        "What do soldiers’ letters tell us that official records do not? Why might a young man in 1900 have felt both excited and uneasy about going to a war on the other side of the world? And how should a country remember a conflict that people still view in different ways?"
+      ]
+    },
+    {
+      id: "ashdown-ward", war: "ww1", title: "Night Duty on the Hospital Ship",
+      name: "Sister Margaret Ashdown (fictional)", role: "Army nurse", years: "1915–1919", place: "Egypt, the Aegean and England",
+      summary: "A nurse keeps a ward lamp burning through a campaign that tested every skill she had.",
+      art: "document", art2: "portrait", tags: ["nursing", "Gallipoli", "hospital ships", "women"],
+      body: [
+        "Margaret Ashdown had been a ward sister in a Wellington hospital for six years when she put her name down for the New Zealand Army Nursing Service. She was thirty-one, practical, and a little impatient with fuss. When her posting came through in 1915, she packed two uniforms, a pocket watch and a book of crosswords.",
+        "This is a sample story. Margaret is invented, but the service she joined is real. New Zealand nurses served in Egypt, on hospital ships, in Britain and in France during the First World War. They looked after wounded, sick and exhausted soldiers, often under pressure, with limited supplies and very long shifts.",
+        "## Learning the work again",
+        "The campaign at Gallipoli began in April 1915, and within weeks the numbers of wounded and sick overwhelmed the medical services. Hospitals in Egypt filled quickly. Margaret found herself running a ward in a converted building, with beds in corridors and not enough linen. Dysentery, typhoid and infected wounds were as much a challenge as injuries from the fighting.",
+        "Her routine became fixed. Before dawn she checked dressings. By mid-morning the ward was loud with orderlies and visitors. At night, she walked the rows with a shaded lamp, listening for the change in a man’s breathing that told her something was wrong.",
+        "> “The lamp was not for seeing by. It was so that a man who woke in the dark would know someone was there.”",
+        "## The hospital ship",
+        "Later in the war, Margaret served on a hospital ship carrying wounded men across the sea. Life aboard was cramped and unpredictable, but she found it satisfying in an odd way. Patients were safer than they had been on shore, and the rhythm of the ship, with its engines and its salt air, seemed to settle many of them. She noted that men who had not slept for days would drift off as soon as the ship got under way.",
+        "Hospital ships were marked with red crosses and lit at night so they could be recognised, and they were meant to be protected under the rules of war. Even so, their crews knew the sea carried its own dangers, and drills for emergencies were taken seriously.",
+        "## What nurses carried",
+        "Nurses carried more than medical skill. They wrote letters for men who could not hold a pen, and sometimes the letters were the hardest part of the job. Margaret kept a list of the families she had written to, with a few words about each soldier. It was never meant to be shared, but after the war she could not bring herself to throw it away.",
+        "She also had to carry her own tiredness. Many nurses served for years without proper leave, and some became ill themselves. Their work is sometimes overlooked in a story of battles, yet the survival of thousands of soldiers depended on it.",
+        "## After the war",
+        "Margaret returned to New Zealand in 1919, in a country mourning a generation of young men. She went back to hospital work, trained younger nurses, and refused every request to talk publicly about the war. When asked, she would say only that the ward had been her war, and that it was a good ward.",
+        "Her crossword book, its pages soft with handling, ended up in a museum box with the pocket watch and her old ward lamp. The label beside them is brief. It says what they are, and it says her name.",
+        "## Questions to think about",
+        "Why do you think nurses’ stories were often told less often than those of soldiers in battle? What would you want to know about the daily routine on a hospital ship? And what does a handwritten list of names tell us about how a person remembered the war?"
+      ]
+    },
+    {
+      id: "pohatu-pioneers", war: "ww1", title: "Spades and Songs on the Western Front",
+      name: "Private Rangi Pōhatu (fictional)", role: "Pioneer", years: "1916–1919", place: "France and Belgium",
+      summary: "A young man from the north digs the trenches that keep others alive, and keeps his language alive while he does it.",
+      art: "portrait", art2: "map", tags: ["Māori Pioneer Battalion", "trenches", "language", "Western Front"],
+      body: [
+        "Rangi Pōhatu grew up speaking te reo Māori at home and English at school, and he had never been farther from his village than the nearest port. In 1916, at nineteen, he enlisted in the Pioneers, the unit that built, repaired and dug, and he went to Europe with a spade, a rifle and a head full of songs.",
+        "This is a sample story. Rangi is an invented person, but the unit he belonged to is part of New Zealand’s real history. The Māori Contingent and later the Pioneer Battalion served on Gallipoli and then on the Western Front, where they did much of the heavy work of trench building, road repair and the construction of defences.",
+        "## Digging in",
+        "People often imagine war as a story of charges and gunfire. Pioneers saw it differently. Their work was mud, timber, wire and sandbags. A trench had to be dug to the right depth, drained, and shored up with wood and corrugated iron. Roads and tracks had to be laid so that supplies could move forward. When shells broke the ground, the work started again.",
+        "Winter on the Western Front was punishing. Rangi wrote that the cold in northern France went into his bones in a way no New Zealand frost ever had. His boots rarely dried, and he learned to rub whale oil into his feet, advice that an older soldier passed on.",
+        "> “When the work was done, someone would start a song, and for a short while the trench felt like home.”",
+        "## Language and belonging",
+        "Singing was one way the men kept connection with home. Waiata and haka were performed for comrades and visiting dignitaries, and they also served a quieter purpose, reminding the men who they were. Rangi found that his language, which had sometimes been discouraged in his schooling, was the thing that held his group together under strain.",
+        "Many Māori soldiers also faced a particular question. They were serving a government whose policies had often caused hardship to their own communities. Historians have written about the many reasons men enlisted, including loyalty, adventure, a wish to show equal citizenship, and the pull of family and community. Rangi’s own reasons, as he told them later, were mixed.",
+        "## The long advance",
+        "In 1918 the war became more mobile. Pioneers followed the advancing troops, repairing roads and bridges that retreating forces had wrecked. Rangi was among those who worked beside the engineers to rebuild a crossing under the pressure of tight timing. It was exhausting, careful work, and when the bridge held, nobody cheered. They simply moved on to the next one.",
+        "The Armistice on 11 November 1918 arrived as a rumour first. Rangi remembered a strange quiet in the afternoon, with the guns silent, and men standing on the edge of a trench looking at the sky as if they had forgotten what to do with it.",
+        "## Home again",
+        "He returned in 1919 to find the community changed by the influenza epidemic that had struck New Zealand in late 1918. Many families had lost loved ones, and his homecoming was bittersweet. He took up farm work, helped with the building of a meeting house, and taught the young ones the songs the Pioneers had sung.",
+        "Years later, when asked what he remembered most, he said he remembered the sound of the men singing together on a cold night in France.",
+        "## Questions to think about",
+        "Why is the work of building and repairing so important in a war? How might a soldier’s language and culture help them through hard times? And what do you think it meant to come home to a community that had also been through its own loss?"
+      ]
+    },
+    {
+      id: "pruett-crete", war: "ww2", title: "Olive Groves and Long Roads",
+      name: "Gunner Stanley Pruett (fictional)", role: "Artilleryman", years: "1940–1945", place: "Greece, Crete, North Africa and Italy",
+      summary: "An Otago bank clerk follows the 2nd New Zealand Division across three countries and learns to value a good cup of tea.",
+      art: "portrait", art2: "map", tags: ["artillery", "Mediterranean", "Crete", "Italy"],
+      body: [
+        "Stanley Pruett was a bank clerk in Dunedin with neat handwriting and a talent for arithmetic. When he enlisted in 1940, someone noticed the arithmetic and sent him to the artillery, where calculating angles and distances was half the job.",
+        "This is a sample story. Stanley is an invented person, but the route he follows is based on the real path of the 2nd New Zealand Division. It sailed from New Zealand in 1940, trained in Egypt, fought in Greece and on Crete in 1941, took part in the North African campaign, and later fought up the length of Italy.",
+        "## Greece and Crete",
+        "In April 1941, Allied forces were sent to Greece, then pulled back as German forces advanced. Many men were evacuated to Crete, where in May a large airborne assault began. The fighting was fierce and the island’s defenders had limited equipment. Stanley’s battery had few guns and fewer shells, and he later described the island as the place where he learned that plans seldom survive the first day.",
+        "Evacuation from Crete was difficult and costly. Many men were taken off by ships, often at night, while others were left behind and became prisoners of war. Stanley was among those who got away, and for years he could not look at an olive tree without thinking of the dust and the noise of those days.",
+        "> “A gun is only as good as the people who trust each other around it.”",
+        "## The desert",
+        "North Africa was a different sort of war. The desert offered little cover and stretched in every direction. Stanley’s days were governed by heat, sand, flies and the discipline of the gun line. He learned to filter water through a sock, to sleep through noise, and to make a pot of tea with a spoonful of water and a fire made from a petrol tin.",
+        "Artillery work was a team effort. One crew member measured, another loaded, another set the fuse. Stanley was good at the measuring. He took a quiet pride in the fact that most of his work was invisible, resting on numbers and trust.",
+        "## Italy",
+        "From 1943 the division fought in Italy, where mountains, rivers and winter weather made progress slow. The campaign included the battles around Cassino in early 1944, where the town and its hilltop monastery were the focus of some of the hardest fighting. Stanley described the landscape as beautiful and exhausting in equal measure, with villages perched on hills and roads clogged with mud.",
+        "Local Italian families sometimes shared what little food they had. Stanley kept a small notebook with a few phrases of Italian, and he remembered one woman who gave him a handful of walnuts and refused any payment.",
+        "## Going home",
+        "He returned to New Zealand in 1945. Like many returned servicemen, he found it hard to explain the war to people who had not been there, and in the end he said very little. He went back to the bank, married, and became treasurer of his local returned servicemen’s association.",
+        "Many years later, a grandchild found the notebook with its Italian phrases, and a line at the back that read: “Be kind to strangers; they are often kinder to you.” It was a small, plain sentence, and it said a good deal about the man.",
+        "## Questions to think about",
+        "Why might a person say very little about their war service after coming home? How did mountains, deserts and weather shape the way these campaigns were fought? And what small objects, like a notebook, can help a family hold on to a story?"
+      ]
+    },
+    {
+      id: "lindqvist-land", war: "ww2", title: "The Land Girl’s Ledger",
+      name: "Dorothy Lindqvist (fictional)", role: "Women’s Land Service worker", years: "1942–1946", place: "Waikato and Canterbury farms",
+      summary: "While the men were away, a city typist learns to milk, plough and keep the books on a dairy farm.",
+      art: "document", art2: "portrait", tags: ["home front", "farming", "women", "rationing"],
+      body: [
+        "Dorothy Lindqvist spent her first twenty years in Auckland, typing invoices in a shipping office. She had never touched a cow. In 1942, with the war in the Pacific suddenly close and farm labour in short supply, she answered a call for women to join the Women’s Land Service.",
+        "This is a sample story. Dorothy is invented, but the home front she knew was real. During the Second World War, New Zealand sent many thousands of men overseas, and farms that produced food for New Zealand and for Britain needed workers. Women stepped in to milk, shear, plant and harvest, often with little training and long days.",
+        "## Learning by doing",
+        "Her first placement was a dairy farm in the Waikato. The farmer’s wife taught her to milk by hand in the cold before sunrise, and for the first week Dorothy’s fingers ached so badly that she could barely hold a fork. By the second week she was faster than she had expected. By the end of the first month she could harness a horse and drive a tractor, though she admitted she did the latter with her eyes wide open.",
+        "> “The cows did not care what I had done in the office. They cared whether I turned up at five.”",
+        "## The ledger",
+        "What made Dorothy valuable, beyond her strong arms, was her typing and bookkeeping. The farm’s accounts were in a muddle, and she began recording each day’s milk yield, costs and supplies in a thick ledger. Over time the ledger showed which cows were thriving and where money was being lost. The farmer, who had not trusted paperwork, became a convert.",
+        "Her ledger survives in a drawer in this fictional account, filled with columns of figures and small notes in the margins: “Rain again,” “Letter from Joe,” “Ran out of sugar.” Together they paint a picture of daily life under rationing, when tea, sugar, butter, petrol and clothing were all controlled.",
+        "## Life on the home front",
+        "The home front was busy in other ways. Families grew vegetables in every spare patch of garden, knitted socks and balaclavas, collected scrap metal, and joined the Home Guard or the Women’s War Service Auxiliary. Schools held fundraising drives, and people crowded around radios for news. Telegrams were dreaded, since they could bring word of a loss.",
+        "Dorothy’s brother Joe was serving with the army in the Pacific. Letters between them were short and cheerful, avoiding mention of danger. In the ledger’s margin she once wrote only: “No news. Kept busy.”",
+        "## After the war",
+        "In 1946 the men came home and many of the women who had taken over their work stepped back, some gladly and some not. Dorothy chose to stay in farming. She married a neighbour’s son, and together they ran a small dairy farm for thirty years, with Dorothy keeping the books.",
+        "Veterans’ history sometimes focuses on those who served overseas, but the war was also won, in part, by the quiet labour of people who kept the country fed and running. Dorothy’s ledger reminds us of that.",
+        "## Questions to think about",
+        "Why do you think records like ledgers, ration books and recipe cards matter to historians? What skills did people have to learn quickly during the war? And how did the war change the kinds of work that women were expected to do?"
+      ]
+    },
+    {
+      id: "merrick-korea", war: "korea", title: "Cold Hills, Warm Letters",
+      name: "Gunner Colin Merrick (fictional)", role: "Field artilleryman", years: "1951–1953", place: "Korean peninsula",
+      summary: "A Southland shearer meets his first real winter in the hills of Korea.",
+      art: "portrait", art2: "document", tags: ["artillery", "winter", "letters", "Kayforce"],
+      body: [
+        "Colin Merrick had shorn sheep on Southland farms since he left school, and he thought he knew about cold. Then he arrived in Korea in the winter of 1951, where the wind came off the hills like a knife and the ground was frozen too hard to dig.",
+        "This is a sample story. Colin is invented, but the force he joins is real. When war broke out in Korea in June 1950, New Zealand sent frigates almost immediately, and then a volunteer land force, known as Kayforce, built around an artillery regiment, the 16th Field Regiment, along with transport, signals and support units. It served alongside Commonwealth and United Nations troops.",
+        "## A war of hills",
+        "The Korean peninsula is mountainous, with steep ridges, narrow valleys and rice paddies. After the fast-moving early months, the war settled into a more static pattern along a front line that moved only slowly. Artillery was vital in this kind of war, supporting infantry on hilltops and breaking up attacks.",
+        "Colin’s gun position was dug into a hillside, with sandbagged walls and a canvas roof. Cold was the enemy he met every day. Ink froze in pens, boots stiffened, and the crew learned to keep the gun’s moving parts from seizing by careful use of oil and constant attention.",
+        "> “We joked that the only warm thing in Korea was the tea, and even that went cold in the time it took to carry it.”",
+        "## Mail and small comforts",
+        "Letters were the thread that kept him connected to home. Colin wrote to his mother and his sister every week, and parcels from New Zealand brought socks, fruit cake and tins of home-made biscuits. He described these parcels as “better than a gun going off in your favour.”",
+        "Entertainment was whatever the men could make. There were card games, a battered wind-up gramophone, and informal concerts. Mates from different parts of the country, farm workers and clerks and tradesmen, became close because there was nobody else to rely on.",
+        "## Working with others",
+        "Kayforce was part of a wider Commonwealth force, and Colin met soldiers from Britain, Canada, Australia and India. He picked up bits of slang and learned that the army in other countries did things differently, from the way tea was made to the way orders were given. Local Korean civilians, many of whom had lost homes and families, also worked alongside the troops, and Colin remembered the resilience of a young boy who carried water for the crew.",
+        "The war ended with an armistice in July 1953. It did not bring a peace treaty, and the peninsula remains divided. For many veterans that left a sense of unfinished business, and for decades the conflict was sometimes called a forgotten war, overshadowed by the larger wars that came before and after.",
+        "## Coming home",
+        "Colin returned to a quiet welcome. There were no large parades. He went back to shearing, and later bought a small block of land of his own. He rarely spoke about Korea, but each winter, when the first frost came, he would stand at the door a moment and say, “That’s nothing.”",
+        "His sister kept all the letters in a biscuit tin. They were read again by her grandchildren, who were surprised by how funny he was, and by how often he asked about the dog.",
+        "## Questions to think about",
+        "Why do some wars seem to be remembered less than others? How does terrain change the way a war is fought? And what could a collection of letters teach us about a person that a list of dates could not?"
+      ]
+    },
+    {
+      id: "garrity-jungle", war: "malaya", title: "Green Silence",
+      name: "Corporal Neil Garrity (fictional)", role: "Signaller", years: "1957–1965", place: "Malaya and Borneo",
+      summary: "A radio operator learns to listen in two kinds of jungle, and to be patient in both.",
+      art: "map", art2: "portrait", tags: ["jungle", "signals", "Malayan Emergency", "Confrontation"],
+      body: [
+        "Neil Garrity trained as a radio operator in a hot, cramped hut in Waiouru, and he thought of himself as a talker. It was a surprise to find that his real job, in the jungles of Southeast Asia, was mostly listening.",
+        "This is a sample story. Neil is invented, but the setting is real. New Zealand forces served in the Malayan Emergency, a long counter-insurgency campaign that began in 1948 and ran until 1960, and later in Borneo during Confrontation, a period of tension between Malaysia and Indonesia from 1963 to 1966. Infantry, air force, navy and special forces personnel took part.",
+        "## Learning the jungle",
+        "Jungle was a challenge unlike any New Zealand bush. It was hot and humid, with thick undergrowth, leeches, insects and a constant dripping that soaked everything. Patrols moved slowly and quietly, sometimes covering only a few kilometres in a day. Visibility was often only a few metres, and a patrol might spend days without seeing a single person.",
+        "Neil carried a heavy radio set on his back, along with spare batteries and a code book. His job was to keep the patrol in touch with base, which in dense forest was never simple. Radio signals were absorbed by trees and hills, and he spent hours finding a clearing where he could make a connection.",
+        "> “You learn the jungle has a voice. After a while the silence tells you something too.”",
+        "## Work and rhythm",
+        "Patrols relied on discipline. Each man had a role: the scout watching ahead, the signaller keeping contact, the medic with first aid supplies. They slept in simple shelters and ate rations that were sometimes monotonous, with tins of rice, biscuits and stew. Neil’s patrol kept morale up with small rituals, such as boiling water at the same time each evening and sharing a single piece of chocolate when the patrol finished.",
+        "Local communities were important. In both Malaya and Borneo, troops relied on the knowledge of local people, including indigenous trackers who understood the forest far better than any newcomer. Neil came to respect the skills of these guides and remembered one who could read the weather by the sound of the birds.",
+        "## Borneo",
+        "In Borneo, patrols operated along a long, rugged border, with rivers and steep ridges. Helicopters were used for moving supplies and people, and Neil’s radio skills became even more important. Operations were conducted in tight secrecy, and many details remained unspoken for years afterward.",
+        "New Zealand’s involvement ended in the mid-1960s, after a ceasefire and a political settlement. For Neil it ended with a flight home, a medical check and a short, polite conversation with an officer. He said that was the moment he noticed how loud the world was.",
+        "## Afterwards",
+        "He worked as a telephone technician and later taught radio skills to young people in a community club. He kept a small piece of jungle bark, tucked in a drawer, as a reminder. When his granddaughter asked what it was, he said, “It’s a quiet place,” and left it at that.",
+        "## Questions to think about",
+        "Why is communication such a critical skill in a jungle patrol? How do the needs of a campaign shape the kinds of people who are valued in a team? And why might a returning soldier find ordinary life suddenly very loud?"
+      ]
+    },
+    {
+      id: "kimball-battery", war: "vietnam", title: "A Quiet Return",
+      name: "Gunner Trevor Kimball (fictional)", role: "Artillery gun number", years: "1968–1969", place: "South Vietnam",
+      summary: "A young gunner serves a year abroad, then finds that coming home is its own long journey.",
+      art: "medal", art2: "document", tags: ["artillery", "homecoming", "recognition", "memory"],
+      body: [
+        "Trevor Kimball was twenty when he was posted to a New Zealand artillery battery serving in South Vietnam. He had not chosen to be a soldier for a cause. He had signed on after leaving school because the army offered a trade and some travel, and the posting came as a fact, not a decision.",
+        "This is a sample story. Trevor is invented, but the context is real. New Zealand’s military involvement in Vietnam began with a small engineer team in 1964 and grew to include artillery batteries, infantry companies, special forces, medical and civil teams. It lasted until 1972. The war divided opinion in New Zealand, with large protests and bitter arguments in homes and workplaces.",
+        "## The work of the battery",
+        "Trevor’s battery supported Australian and New Zealand infantry operating in a province of South Vietnam. His job was on the gun line, loading and preparing shells. It was physical, repetitive work, carried out in heat, humidity and monsoon rain. Fire missions could come at any hour, and the crew learned to be awake and efficient in the middle of the night.",
+        "Between missions there was routine: cleaning the gun, repairing sandbags, writing letters, playing cards. A hand-lettered sign over the mess tent said, “Tea is not a luxury.” Trevor liked that. He also liked the cheerful chaos of the Australian cooks, who could somehow produce a roast dinner on a Sunday.",
+        "> “For twelve months you do your job and count the days. Nobody tells you the counting does not stop when you get on the plane.”",
+        "## Local life",
+        "Trevor saw the country mostly from a distance, but a few experiences stayed with him. He remembered the way farmers continued to plant and harvest in fields close to the fighting, and the way children waved at passing vehicles. He understood that the war was not only happening to soldiers, and that civilians suffered in ways he could hardly begin to imagine.",
+        "## Coming home",
+        "Returning to New Zealand, Trevor found no marching band. In some places, returned personnel were met with indifference or even hostility, because the war itself was so controversial. Many veterans felt that their service was either unnoticed or blamed on them, even though they had been sent by their government. Trevor said little, and for years he did not wear his medals.",
+        "Some veterans also had health concerns linked to their service, including those associated with the herbicides used in the conflict. For many years there were arguments about acknowledgement and support. In 2008 the New Zealand government formally apologised to Vietnam veterans and their families and acknowledged the effects of their service. Many veterans said that this recognition mattered deeply, even though it came late.",
+        "## Understanding, slowly",
+        "Trevor eventually joined a veterans’ group, not to talk about the war but to sit with people who did not need it explained. He helped organise a reunion, and a younger relative came along to listen. It was the first time he had told the story in full.",
+        "He wears his medals now, on one day a year. His relative later wrote: “Dad says the war was complicated. He says the people were not.”",
+        "## Questions to think about",
+        "Why can a war be controversial while the people who served in it still deserve respect and care? What helps people feel recognised after service? And how can we listen to stories that complicate our own opinions?"
+      ]
+    },
+    {
+      id: "whitcombe-timor", war: "peace", title: "Blue Beret, Red Dust",
+      name: "Sergeant Aroha Whitcombe (fictional)", role: "Peacekeeper and logistics NCO", years: "1999–2000", place: "Timor-Leste",
+      summary: "A logistics sergeant discovers that keeping the peace often means keeping the water running.",
+      art: "medal", art2: "map", tags: ["United Nations", "logistics", "Timor-Leste", "community"],
+      body: [
+        "Aroha Whitcombe was a logistics sergeant, the kind of soldier who knows where everything is and why it is late. In 1999 she was sent to East Timor, now Timor-Leste, as part of an international force whose job was not to win a war but to restore safety so people could rebuild their lives.",
+        "This is a sample story. Aroha is invented, but the mission is real. After a vote for independence in August 1999 was followed by violence, an Australian-led international force, with significant New Zealand participation, was deployed in September to restore security. It was later succeeded by a United Nations administration. New Zealand has also served in peacekeeping and monitoring missions in places such as Sinai, Cambodia, Bosnia, Bougainville and the Solomon Islands.",
+        "## The work behind the work",
+        "Peacekeeping requires more than patrols. A base needs food, fuel, water and medical supplies, and roads in the wet season can turn into rivers of mud. Aroha’s days were organised around spreadsheets, convoys and the fragile logistics of a place whose infrastructure had been damaged.",
+        "She spent hours working out how to move supplies to remote outposts, and she became expert at negotiating with local suppliers and drivers. A broken axle, a flooded bridge or a missing generator part could halt a whole operation.",
+        "> “A convoy is a kind of promise. If it arrives, people believe in the rest.”",
+        "## People, not only plans",
+        "Aroha found that the most important lessons came from the people she met. She learned a handful of phrases in Tetum, and local children taught her more. She remembered a village elder who offered her sweet coffee and refused to discuss anything serious until she had finished the cup.",
+        "New Zealand peacekeepers have often been noted for working closely with communities, building relationships rather than keeping distance. In Timor-Leste, New Zealand personnel also helped with practical projects, like repairing a school roof and setting up a clean water supply, alongside their security role.",
+        "## The hardest parts",
+        "Peacekeeping can be frustrating. Soldiers may see suffering and be limited in what they can do. They work under rules of engagement and political agreements, and they know that their presence is only one piece of a larger effort. Aroha admitted that some nights she lay awake thinking about people she could not help.",
+        "At the same time, she saw small signs of progress: markets reopening, children returning to class, neighbours greeting one another again. She described it as the slow, plain work of making a place feel safe enough to start again.",
+        "## Home",
+        "Back in New Zealand, Aroha continued her career and later became an instructor, teaching younger soldiers about logistics and how to work with communities. She kept a blue beret in a frame at home, with a small stone from a Timorese river beside it, a gift from a child.",
+        "When the anniversary of the independence vote came around, she would take the stone out and set it on her desk for the day. She never needed to explain it. People who asked were told, simply, that it was a reminder of a good job done properly.",
+        "## Questions to think about",
+        "How is peacekeeping different from fighting a war? Why might logistics be called the backbone of any mission? And what makes a community willing to trust outsiders who arrive in a time of crisis?"
+      ]
+    }
+  ]
+};

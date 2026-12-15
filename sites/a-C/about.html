@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the research | Ribbon &amp; Record</title>
+<meta name="description" content="How Ribbon &amp; Record researches and writes veterans’ stories, which sources it uses and how to contribute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+<a class="skip" href="#main">Skip to main content</a>
+<div class="preview-banner" role="note">Design preview — sample content</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Ribbon &amp; Record</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html" aria-current="page">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="page-head">
+      <h1>About the research</h1>
+      <p>How a story gets from a box of papers to a page you can read in ten minutes.</p>
+    </div>
+
+    <div class="split">
+      <div class="prose">
+        <h2>Method</h2>
+        <ol class="steps">
+          <li><h3>Find the person</h3><p>We start with a service record, a letter, a diary or a family memory, and note what each source can and cannot tell us.</p></li>
+          <li><h3>Check the context</h3><p>We compare personal accounts with official histories, unit diaries and newspapers, so dates, places and events line up.</p></li>
+          <li><h3>Write with care</h3><p>Stories are told in plain language. Where a detail is uncertain, the story says so. Difficult subjects are handled directly, without effect for its own sake.</p></li>
+          <li><h3>Ask the family</h3><p>Where possible, relatives read the story before it goes live and can correct it or ask for changes.</p></li>
+        </ol>
+      </div>
+      <div class="prose">
+        <h2>Sources we use</h2>
+        <ul class="plain-list">
+          <li><strong>Service and nominal records</strong> to confirm names, dates and postings.</li>
+          <li><strong>Letters and diaries</strong> for daily life and how people felt.</li>
+          <li><strong>Newspapers</strong> for what the home district was told.</li>
+          <li><strong>Oral histories</strong> recorded with veterans and their families.</li>
+          <li><strong>Official and unit histories</strong> for the wider campaign.</li>
+        </ul>
+        <h2 style="margin-top:2.2rem">This preview</h2>
+        <p>All stories on this site are labelled samples about fictional people. They show the design only. The historical background is kept general.</p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="contrib">
+      <div class="split">
+        <div class="prose">
+          <h2 id="contrib">How to contribute</h2>
+          <p>Once the site holds real stories, you will be able to offer a family record, a photograph or a memory. Please include where the material came from, who has the right to share it and whether anyone named is still living.</p>
+          <p>We will not publish a person’s story without permission from their family or from the person themselves.</p>
+        </div>
+        <div class="prose">
+          <h2>For the site editor</h2>
+          <p>All content lives in <code>data/stories.js</code>. To add a story, copy an existing entry and edit it. Every page renders from that file.</p>
+<pre><code>{ id: "short-unique-id",
+  war: "ww1",         // saw, ww1, ww2, korea,
+                      // malaya, vietnam, peace
+  title: "…", name: "…", role: "…",
+  years: "…", place: "…",
+  art: "portrait",    // portrait, medal, map, document
+  summary: "One sentence.",
+  body: [ "Paragraph", "## Heading", "&gt; Pull quote" ] }</code></pre>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Ribbon &amp; Record</strong> is a design preview with sample content.</p>
+      <p>Made with respect for those who served, and for the families who waited.</p>
+    </div>
+    <div>
+      <p><a href="index.html">Home</a></p>
+      <p><a href="browse.html">Browse stories</a></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

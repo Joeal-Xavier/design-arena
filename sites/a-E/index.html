@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Record: New Zealand veterans’ history (design preview)</title>
+<meta name="description" content="A design preview of a New Zealand veterans’ history site: sample stories and research notes on those who served, from the South African War to peacekeeping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="banner" role="note">Design preview — sample content</div>
+<header class="site-head">
+  <div class="container">
+    <a class="wordmark" href="index.html">Service Record</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="browse.html">Browse stories</a></li>
+        <li><a href="about.html">About the research</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <h1 id="hero-title">Service, remembered one story at a time</h1>
+        <p class="lead">Sample stories of New Zealanders who served, from 1899 to today.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="browse.html">Browse the stories</a>
+          <a class="text-link" href="about.html">About the research</a>
+        </div>
+      </div>
+      <div class="sheet">
+        <table class="record">
+          <caption class="sheet-title">Seven conflicts, seven colours</caption>
+          <thead><tr><th scope="col">Conflict</th><th scope="col" class="num">Years</th></tr></thead>
+          <tbody>
+            <tr data-war="sa"><th scope="row"><a href="browse.html?war=sa"><span class="swatch" aria-hidden="true"></span><span class="t">South African War</span></a></th><td class="num">1899 to 1902</td></tr>
+            <tr data-war="ww1"><th scope="row"><a href="browse.html?war=ww1"><span class="swatch" aria-hidden="true"></span><span class="t">First World War</span></a></th><td class="num">1914 to 1918</td></tr>
+            <tr data-war="ww2"><th scope="row"><a href="browse.html?war=ww2"><span class="swatch" aria-hidden="true"></span><span class="t">Second World War</span></a></th><td class="num">1939 to 1945</td></tr>
+            <tr data-war="korea"><th scope="row"><a href="browse.html?war=korea"><span class="swatch" aria-hidden="true"></span><span class="t">Korea</span></a></th><td class="num">1950 to 1953</td></tr>
+            <tr data-war="malaya"><th scope="row"><a href="browse.html?war=malaya"><span class="swatch" aria-hidden="true"></span><span class="t">Malaya and Borneo</span></a></th><td class="num">1948 to 1966</td></tr>
+            <tr data-war="vietnam"><th scope="row"><a href="browse.html?war=vietnam"><span class="swatch" aria-hidden="true"></span><span class="t">Vietnam</span></a></th><td class="num">1964 to 1972</td></tr>
+            <tr data-war="peace"><th scope="row"><a href="browse.html?war=peace"><span class="swatch" aria-hidden="true"></span><span class="t">Peacekeeping</span></a></th><td class="num">1950s to today</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="featured-title">Start with a story</h2>
+        <a class="text-link" href="browse.html">See all the sample stories</a>
+      </div>
+      <ul class="cards" id="featured"></ul>
+      <noscript><p class="noscript">Stories are drawn from a data file by JavaScript. <a class="text-link" href="browse.html">Open the story list</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head"><h2 id="how-title">How a story is made</h2></div>
+      <ol class="steps">
+        <li><h3>Find the record</h3><p>Service files, letters, newspapers and maps give the dates and places.</p></li>
+        <li><h3>Listen to the family</h3><p>Descendants add what the files leave out: the small, human detail.</p></li>
+        <li><h3>Write it plainly</h3><p>Each piece is checked against the sources and written to be read aloud.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section band-ink" aria-labelledby="invite-title">
+    <div class="container">
+      <h2 id="invite-title">Every name was once a person in a queue for tea.</h2>
+      <div class="actions">
+        <a class="btn" href="browse.html">Browse the stories</a>
+        <button type="button" class="btn" id="random-story" hidden>Read a story at random</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div>
+      <a class="wordmark" href="index.html">Service Record</a>
+      <p class="foot-note">Design preview. Every story is a sample about a fictional person. Historical background is general.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a class="text-link" href="index.html">Home</a></li>
+      <li><a class="text-link" href="browse.html">Browse stories</a></li>
+      <li><a class="text-link" href="about.html">About the research</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="data/stories.js"></script>
+<script src="js/app.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
